@@ -241,3 +241,7 @@ code { font-family: inherit; }
   background: var(--rosa);
   font-weight: 700;
 }
+
+body { font-size: 1.75rem; }
+h1 { font-size: 3rem; }
+ul.puntos li { font-size: 1.75rem; }
