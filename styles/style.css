@@ -1,4 +1,4 @@
-/* DAYLOG · Práctica 4 IPO · CSS compartido por las 11 cards */
+
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap");
 
 :root {
@@ -133,8 +133,9 @@ ul.puntos li {
   padding-left: 1.6rem;
 }
 
+/* Puntos principales: · */
 ul.puntos li::before {
-  content: "-";
+  content: "·";
   position: absolute;
   left: 0;
   top: 0;
@@ -144,9 +145,10 @@ ul.puntos li::before {
 
 ul.puntos strong { color: var(--lila-oscuro); }
 
-/* Sublista (también con guiones, un poco más hacia dentro) */
+/* Subtemas: - */
 ul.puntos li ul.sub { margin: 0.35rem 0 0; padding: 0; list-style: none; }
 ul.puntos li ul.sub li { margin: 0 0 0.3rem; padding-left: 1.6rem; list-style: none; }
+ul.puntos li ul.sub li::before { content: "-"; }
 
 /* ---------- Elemento visual ---------- */
 .visual {
