@@ -28,7 +28,7 @@ body {
   height: 100dvh;
   overflow: hidden;
   font-family: "Roboto", Arial, Helvetica, sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   line-height: 1.3;
   color: var(--tinta);
   background-color: var(--crema);
@@ -105,7 +105,7 @@ body {
 h1 {
   margin: 0;
   font-family: "Poppins", Arial, Helvetica, sans-serif;
-  font-size: 2.5rem;
+  font-size: 3rem;
   line-height: 1.15;
   font-weight: 700;
   color: var(--lila-oscuro);
@@ -134,17 +134,19 @@ ul.puntos li {
 }
 
 ul.puntos li::before {
-  content: "";
+  content: "-";
   position: absolute;
   left: 0;
-  top: 0.55em;
-  width: 0.65rem;
-  height: 0.65rem;
-  border-radius: 50%;
-  background: var(--lila);
+  top: 0;
+  font-weight: 700;
+  color: var(--lila-oscuro);
 }
 
 ul.puntos strong { color: var(--lila-oscuro); }
+
+/* Sublista (también con guiones, un poco más hacia dentro) */
+ul.puntos li ul.sub { margin: 0.35rem 0 0; padding: 0; list-style: none; }
+ul.puntos li ul.sub li { margin: 0 0 0.3rem; padding-left: 1.6rem; list-style: none; }
 
 /* ---------- Elemento visual ---------- */
 .visual {
